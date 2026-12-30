@@ -81,11 +81,11 @@ aside nav button,.phrase b{overflow-wrap:anywhere;max-width:100%}
 <label class="search"><i data-i="search"></i><input type="search" id="findDoc" placeholder="文書を検索" aria-label="文書を検索"></label>
 <div id="docList"></div><small>このブラウザに保存されます</small></section><article><div class="row"><input id="title" placeholder="無題の文書" aria-label="文書タイトル"><button id="undo" aria-label="元に戻す" title="元に戻す"><i data-i="undo"></i></button><button id="redo" aria-label="やり直す" title="やり直す"><i data-i="redo"></i></button><span class="divider"></span><button id="clear" aria-label="本文を消去" title="本文を消去"><i data-i="trash"></i></button><button id="localSave">アプリに保存</button><button id="exportDoc" title="ファイル保存・印刷">出力</button><button class="direct" id="directPdf">PDFに保存</button><button class="direct" id="directWord">ワードに保存</button><button class="direct" id="directTxt">テキストに保存</button><button class="primary" id="copy"><i data-i="copy"></i>コピー</button></div>
 <div class="page"><div id="body" class="rich" role="textbox" aria-multiline="true" contenteditable="true"  aria-label="本文" placeholder="ここに文章を入力してください…" autofocus aria-autocomplete="list" aria-controls="menu"></div><div id="menu" role="listbox" hidden></div></div>
-<div class="tip" id="tip"><i data-i="bulb"></i>「おせわ」や「よろ」と入力すると、定型文の候補が表示されます。</div>
+<div class="tip" id="tip"><i data-i="bulb"></i>「新規登録」で定型文を追加すると、登録した読みで候補を呼び出せます。</div>
 <footer><button id="toggle" aria-pressed="true">入力候補</button><span class="push" id="count"></span></footer></article>
 <aside><h2><i data-i="book"></i>文例とひな形</h2><svg class="plane" viewBox="0 0 100 55"><path stroke-dasharray="3 4" stroke-width="1.2" d="M2 45Q43 55 39 33C35 19 15 49 58 36"/><path fill="#dcf2eb" d="M45 20L92 6 77 43 64 31 57 39 56 26Z"/><path d="M56 26L92 6 64 31M57 39L59 28"/></svg>
 <div id="switcher"><button id="short">定型文</button><button id="long">業務資料</button></div><div class="tagActions"><button id="add"><i data-i="plus"></i>新規登録</button><button id="manageTags">タグ編集</button></div><label class="search"><i data-i="search"></i><input id="query" type="search" placeholder="定型文を検索" aria-label="定型文を検索"></label><nav></nav><div id="list"></div></aside></main>
-<dialog><h2>使い方</h2>文字を選択して上部のツールバーで太字や見出しを設定できます。「新規登録」で本文から取り込むと書式も保存されます。<p>本文に「おせわ」「かくにん」などと入力し、日本語の変換を確定します。候補をクリックするか、↑ ↓ で選んで Enter または Tab で挿入できます。Esc で候補を閉じます。<p>定型文の ＋ を押すとカーソル位置に挿入します。範囲を選択している場合は置き換えます。</p>「アプリに保存」で左の文書一覧に追加できます。保存後の変更は自動保存されます。「新しい文書」で次の文書を作成できます。「出力」からWord・リッチテキスト・印刷を選べます。「PDFに保存」「ワードに保存」「テキストに保存」で直接ダウンロードできます。テキスト（.txt）は書式なしのUTF-8です。コピーと文書保存の対象は本文です。タイトルと本文はこのブラウザに自動保存されます。<form method="dialog"><button class="primary">閉じる</button></form><p>「タグ編集」で分類を追加・改名・削除できます。「新規登録」やペンの編集画面でタグを選べます。各項目のペンを押すと編集できます。登録内容はこのブラウザに保存されます。</p><p>「業務資料」からひな形を選んで内容を確認し、本文に挿入できます。「ぎじろく」「にっぽう」などの入力でも呼び出せます。</p></dialog><dialog id="tagManager" aria-labelledby="tagHeading">
+<dialog><h2>使い方</h2>文字を選択して上部のツールバーで太字や見出しを設定できます。「新規登録」で本文から取り込むと書式も保存されます。<p>本文に登録した読みを入力し、日本語の変換を確定します。候補をクリックするか、↑ ↓ で選んで Enter または Tab で挿入できます。Esc で候補を閉じます。<p>定型文の ＋ を押すとカーソル位置に挿入します。範囲を選択している場合は置き換えます。</p>「アプリに保存」で左の文書一覧に追加できます。保存後の変更は自動保存されます。「新しい文書」で次の文書を作成できます。「出力」からWord・リッチテキスト・印刷を選べます。「PDFに保存」「ワードに保存」「テキストに保存」で直接ダウンロードできます。テキスト（.txt）は書式なしのUTF-8です。コピーと文書保存の対象は本文です。タイトルと本文はこのブラウザに自動保存されます。<form method="dialog"><button class="primary">閉じる</button></form><p>「タグ編集」で分類を追加・改名・削除できます。「新規登録」やペンの編集画面でタグを選べます。各項目のペンを押すと編集できます。登録内容はこのブラウザに保存されます。</p><p>「業務資料」からひな形を選んで内容を確認し、本文に挿入できます。登録した読みの入力でも呼び出せます。</p></dialog><dialog id="tagManager" aria-labelledby="tagHeading">
 <div class="actions"><h2 id="tagHeading"></h2><button class="push" id="tagClose" aria-label="閉じる">✕</button></div>
 <form id="tagForm"><input maxlength="24" required aria-label="新しいタグ名" placeholder="新しいタグ名"><button class="primary">追加</button></form>
 <div id="tagError" role="alert"></div><div id="tagRows"></div>
@@ -120,185 +120,14 @@ bulb:'M9 17C9 14 5 14 5 9A7 7 0 1 1 19 9C19 14 15 14 15 17ZM10 21H14',
 search:'M17 10A7 7 0 1 1 3 10 7 7 0 1 1 17 10L21 21',plus:'M5 12H19M12 5V19',check:'M4 12L10 18 20 6'}
 const icon=k=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+paths[k]+'"/></svg>'
 document.querySelectorAll('i').forEach(i=>i.outerHTML=icon(i.dataset.i))
-const phrases=`挨拶 おせわ お世話になっております。
-挨拶 いつも,おせわ いつも大変お世話になっております。
-依頼 かくにん,ごかくにん,確認 ご確認のほど、よろしくお願いいたします。
-お礼 ありがとう,れんらく,ごれんらく ご連絡いただき、ありがとうございます。
-結び よろしく,どうぞ どうぞよろしくお願いいたします。
-お詫び もうしわけ,すみません 誠に申し訳ございません。
-挨拶 おつかれ お疲れ様です。
-挨拶 はじめ はじめまして。突然のご連絡失礼いたします。
-挨拶 ひごろ,へいそ 平素より格別のご高配を賜り、厚く御礼申し上げます。
-挨拶 ごぶさた ご無沙汰しております。
-依頼 おてすう,てま,かくにん お手数をおかけしますが、ご確認いただけますと幸いです。
-依頼 おねがい,たいおう,ごたいおう 恐れ入りますが、ご対応をお願いいたします。
-依頼 へんしん,ごへんしん,返信 お忙しいところ恐縮ですが、ご返信いただけますでしょうか。
-依頼 にってい,つごう,ごつごう ご都合のよい日時をお知らせいただけますと幸いです。
-依頼 けんとう,ごけんとう ご検討のほど、よろしくお願いいたします。
-お礼 ありがとう,たいおう,ごたいおう 迅速にご対応いただき、誠にありがとうございます。
-お礼 ありがとう,へんしん,ごへんしん ご返信いただき、ありがとうございます。
-お礼 おれい,かんしゃ 心より御礼申し上げます。
-お礼 せんじつ,じかん 先日はお忙しい中、お時間をいただきありがとうございました。
-お詫び おくれ,へんしん,もうしわけ 返信が遅くなり、申し訳ございません。
-お詫び めいわく,ごめいわく,おわび ご迷惑をおかけしましたこと、深くお詫び申し上げます。
-お詫び しつれい,すみません 大変失礼いたしました。
-連絡 しょうち,りょうかい 承知いたしました。
-連絡 かしこまり かしこまりました。
-連絡 てんぷ,しりょう 資料を添付いたしましたので、ご確認ください。
-連絡 かくにん,れんらく 確認のうえ、改めてご連絡いたします。
-連絡 けんめい,ひょうき 表題の件につきまして、以下のとおりご案内いたします。
-連絡 きょうゆう,ほうこく 進捗状況についてご報告いたします。
-結び よろしく よろしくお願いいたします。
-結び よろしく,なにとぞ 何卒よろしくお願い申し上げます。
-結び ひきつづき,よろしく 引き続き、よろしくお願いいたします。
-結び こんご,よろしく 今後ともどうぞよろしくお願い申し上げます。
-結び とりいそぎ 取り急ぎ、御礼まで申し上げます。
-結び ふめい,ごふめい ご不明な点がございましたら、お気軽にお問い合わせください。`.split('\n').map(line=>{let [cat,key,t]=line.split(' ');return {cat,t,keys:[t,...key.split(',')]}})
-const a=$('#body'),title=$('#title'),m=$('#menu'),q=$('#query'),toggle=$('#toggle'),cats=['すべて',...new Set(phrases.map(p=>p.cat))]
+// Keep only legacy category IDs for previously edited templates and backups.
+const legacyCategories=["挨拶","挨拶","依頼","お礼","結び","お詫び","挨拶","挨拶","挨拶","挨拶","依頼","依頼","依頼","依頼","依頼","お礼","お礼","お礼","お礼","お詫び","お詫び","お詫び","連絡","連絡","連絡","連絡","連絡","連絡","結び","結び","結び","結び","結び","結び"]
+const a=$('#body'),title=$('#title'),m=$('#menu'),q=$('#query'),toggle=$('#toggle'),cats=['すべて',...new Set(legacyCategories)]
 let category=cats[0],matches=[],idx=0,ime=false,timer,back=[],forward=[]
 const norm=s=>s.normalize('NFKC').replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96))
-const docs=[
- [
-  "報告",
-  "業務日報",
-  "にっぽう,日報,ぎょうむにっぽう",
-  "日付／氏名",
-  "本日の業務と成果",
-  "未完了の作業と理由",
-  "相談事項",
-  "明日の予定"
- ],
- [
-  "会議",
-  "議事録",
-  "ぎじろく,かいぎ",
-  "会議名",
-  "日時／場所",
-  "出席者／記録者",
-  "議題",
-  "決定事項",
-  "主な意見と保留事項",
-  "次の作業／担当者／期限",
-  "次回の予定"
- ],
- [
-  "報告",
-  "業務報告書",
-  "ぎょうむほうこく,ほうこくしょ,報告書",
-  "報告日／報告者",
-  "件名／対象期間",
-  "報告の要点",
-  "実施内容",
-  "結果と目標との差",
-  "課題と対応策",
-  "今後の予定"
- ],
- [
-  "報告",
-  "週間業務報告書",
-  "しゅうほう,週報",
-  "対象期間／氏名",
-  "今週の目標",
-  "実績と進捗率",
-  "課題と支援が必要な点",
-  "来週の優先事項"
- ],
- [
-  "会議",
-  "会議アジェンダ",
-  "あじぇんだ,かいぎ,議題",
-  "会議名／日時／場所",
-  "参加者",
-  "会議の目的",
-  "決めたいこと",
-  "議題／進行担当／所要時間",
-  "事前に確認する資料"
- ],
- [
-  "企画",
-  "企画書",
-  "きかくしょ",
-  "企画名／作成者",
-  "背景と課題",
-  "目的と対象者",
-  "企画内容",
-  "実施体制と日程",
-  "必要な予算と内訳",
-  "期待する効果と評価方法"
- ],
- [
-  "企画",
-  "提案書",
-  "ていあんしょ",
-  "提案先／提案者",
-  "提案の要旨",
-  "現状の課題",
-  "具体的な解決策",
-  "導入費用と期待効果",
-  "導入までの手順",
-  "ご判断いただきたい事項"
- ],
- [
-  "申請",
-  "稟議書",
-  "りんぎしょ",
-  "件名／起案日／起案者",
-  "承認を求める事項",
-  "目的と必要性",
-  "選定先と選定理由",
-  "金額（税込）／予算科目",
-  "実施予定日",
-  "添付資料／承認欄"
- ],
- [
-  "共有",
-  "業務引継書",
-  "ひきつぎ,引き継ぎ",
-  "業務名／引継日",
-  "前任者／後任者",
-  "作業手順と頻度",
-  "進行中の案件と期限",
-  "資料の保管場所",
-  "関係者と連絡先",
-  "注意点と例外時の対応"
- ],
- [
-  "報告",
-  "トラブル報告書",
-  "とらぶる,しょうがい,障害",
-  "発生日時／報告者",
-  "事象と現在の状況",
-  "影響範囲",
-  "対応経緯（時刻順）",
-  "判明した原因と未確認事項",
-  "再発防止策／担当者／期限",
-  "次回報告予定"
- ],
- [
-  "共有",
-  "作業手順書",
-  "てじゅん,さぎょう,マニュアル",
-  "作業名／更新日",
-  "目的と対象者",
-  "事前準備",
-  "作業手順（実施順）",
-  "完了の確認方法",
-  "異常時の対応と連絡先"
- ],
- [
-  "報告",
-  "出張報告書",
-  "しゅっちょう",
-  "氏名／出張期間",
-  "訪問先／面談者",
-  "目的",
-  "実施内容と成果",
-  "費用内訳",
-  "今後の対応／担当者／期限"
- ]
-].map(([cat,name,keys,...fields])=>({cat,name,keys:[name,...keys.split(',')],fields,t:name+'\n\n'+fields.map(f=>'■ '+f+'\n［記入］').join('\n\n')}))
+const legacyDocCategories=["報告","会議","報告","報告","会議","企画","企画","申請","共有","報告","共有","報告"]
 let long=false
-const defaults=[...phrases.map((p,i)=>({...p,id:'s'+i,doc:false})),...docs.map((p,i)=>({...p,id:'d'+i,doc:true}))]
+const defaults=[...legacyCategories.map((cat,i)=>({cat,id:'s'+i,doc:false})),...legacyDocCategories.map((cat,i)=>({cat,id:'d'+i,doc:true}))]
 // Rebuild imported markup from an allowlist, including local drafts and pasted text.
 function clean(html){
  const temp=document.createElement('template'),out=document.createElement('div')
@@ -406,10 +235,10 @@ function setup(el){
 }
 const storageKey='tsumugi-templates-v1'
 const untagged='未分類',reserved=['すべて','登録済み',untagged]
-function initialTags(){
+function initialTags(legacy=false){
  return [false,true].map(doc=>{
   const items=defaults.filter(p=>p.doc===doc)
-  return {names:[...new Set(items.map(p=>p.cat))],base:Object.fromEntries(items.map(p=>[p.id,p.cat]))}
+  return {names:legacy?[...new Set(items.map(p=>p.cat))]:[],base:Object.fromEntries(items.map(p=>[p.id,legacy?p.cat:untagged]))}
  })
 }
 let saved=[],tagSets=initialTags()
@@ -418,11 +247,11 @@ function migrate(items){
 }
 try{
  const data=JSON.parse(localStorage.getItem(storageKey)||'[]')
- if(Array.isArray(data))saved=migrate(data)
+ if(Array.isArray(data)){saved=migrate(data);if(data.length)tagSets=initialTags(true)}
  else{saved=data.templates;tagSets=data.tagSets}
 }catch{}
 function library(){
- return [...saved,...defaults.filter(p=>!saved.some(x=>x.id===p.id)).map(p=>({...p,cat:tagSets[+p.doc].base[p.id]}))]
+ return saved
 }
 const tagDialog=$('#tagManager'),tagChoice=$('#tagChoice'),tagInput=$('#tagForm input')
 function tagChange(oldName,newName){
@@ -475,7 +304,7 @@ function edit(p){
 const options=tagSets[+long].names
 tagChoice.replaceChildren(...[untagged,...options].map(name=>new Option(name,name)))
 tagChoice.value=p?.cat||(options.includes(category)?category:untagged)
-const base=p&&defaults.find(x=>x.id===p.id)
+
 $('#heading').textContent=(long?'業務資料':'定型文')+(p?'を編集':'を登録')
 labelField.value=p?.name||p?.t.slice(0,60)||''
 reading.value=p?p.keys.slice(1).join('、'):''
@@ -493,8 +322,8 @@ catch{$('#error').textContent='保存できません。ブラウザの保存設�
 saved=next;editor.close();switchMode(long)
 }
 $('#remove').hidden=!p?.custom
-$('#remove').textContent=base?'初期値に戻す':'削除'
-$('#remove').onclick=()=>{if(confirm(base?'編集内容を破棄して初期値に戻しますか？':'この登録を削除しますか？'))persist()}
+$('#remove').textContent='削除'
+$('#remove').onclick=()=>{if(confirm('この登録を削除しますか？'))persist()}
 $('#dismiss').onclick=()=>editor.close()
 $('#editForm').onsubmit=e=>{
 e.preventDefault()
@@ -538,7 +367,7 @@ b.onclick=()=>long?showDoc(p):insert(p.t,0,p.html)
 pen.className='edit';pen.innerHTML=icon('pen');pen.title='編集';pen.ariaLabel=(p.name||p.t)+'を編集';pen.onclick=()=>edit(p)
 row.append(b,pen);return row
 }))
-if(!items.length)$('#list').innerHTML='<p>該当する定型文がありません。</p>'
+if(!items.length)$('#list').textContent=source.length?'条件に合う項目がありません。':'「新規登録」から'+(long?'業務資料のひな形':'定型文')+'を追加してください。'
 $('#list').scrollTop=0
 }
 q.oninput=list;list()
@@ -763,7 +592,7 @@ function validateBackup(data){
  check(data?.app==='tsumugi'&&[1,2,3,4].includes(data.version)&&string(data.createdAt)&&Number.isFinite(Date.parse(data.createdAt)))
  const d=data.draft
  check(string(d?.title)&&string(d.body)&&['true','false'].includes(d.enabled)&&Array.isArray(data.templates))
- const sets=data.version===4?data.tagSets:initialTags()
+ const sets=data.version===4?data.tagSets:initialTags(true)
  check(Array.isArray(sets)&&sets.length===2)
  for(const [i,set] of sets.entries()){
   check(Array.isArray(set?.names)&&set.names.every(n=>filled(n)&&n.length<=24&&n===n.trim()&&!reserved.includes(n))&&new Set(set.names).size===set.names.length)
