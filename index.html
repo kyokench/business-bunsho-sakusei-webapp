@@ -79,13 +79,13 @@ aside nav button,.phrase b{overflow-wrap:anywhere;max-width:100%}
 <div class="actions"><h2>保存した文書</h2><button class="push" id="hideDocs" aria-label="文書一覧を閉じる">✕</button></div>
 <button id="newDoc"><i data-i="plus"></i>新しい文書</button>
 <label class="search"><i data-i="search"></i><input type="search" id="findDoc" placeholder="文書を検索" aria-label="文書を検索"></label>
-<div id="docList"></div><small>このブラウザに保存されます</small></section><article><div class="row"><input id="title" placeholder="無題の文書" aria-label="文書タイトル"><button id="undo" aria-label="元に戻す" title="元に戻す"><i data-i="undo"></i></button><button id="redo" aria-label="やり直す" title="やり直す"><i data-i="redo"></i></button><span class="divider"></span><button id="clear" aria-label="本文を消去" title="本文を消去"><i data-i="trash"></i></button><button id="localSave">アプリに保存</button><button id="exportDoc" title="ファイル保存・印刷">出力</button><button class="direct" id="directPdf">PDFに保存</button><button class="direct" id="directWord">ワードに保存</button><button class="direct" id="directTxt">テキストに保存</button><button class="primary" id="copy"><i data-i="copy"></i>コピー</button></div>
+<div id="docList"></div><small>このブラウザに保存されます</small></section><article><div class="row"><input id="title" placeholder="無題の文書" aria-label="文書タイトル"><button id="undo" aria-label="元に戻す" title="元に戻す"><i data-i="undo"></i></button><button id="redo" aria-label="やり直す" title="やり直す"><i data-i="redo"></i></button><span class="divider"></span><button id="clear" aria-label="本文を消去" title="本文を消去"><i data-i="trash"></i></button><button id="localSave">アプリに保存</button><button id="exportDoc" title="ファイル保存・印刷">Excel・出力</button><button class="direct" id="directPdf">PDFに保存</button><button class="direct" id="directWord">ワードに保存</button><button class="direct" id="directTxt">テキストに保存</button><button class="primary" id="copy"><i data-i="copy"></i>コピー</button></div>
 <div class="page"><div id="body" class="rich" role="textbox" aria-multiline="true" contenteditable="true"  aria-label="本文" placeholder="ここに文章を入力してください…" autofocus aria-autocomplete="list" aria-controls="menu"></div><div id="menu" role="listbox" hidden></div></div>
 <div class="tip" id="tip"><i data-i="bulb"></i>「新規登録」で定型文を追加すると、登録した読みで候補を呼び出せます。</div>
 <footer><button id="toggle" aria-pressed="true">入力候補</button><span class="push" id="count"></span></footer></article>
 <aside><h2><i data-i="book"></i>文例とひな形</h2><svg class="plane" viewBox="0 0 100 55"><path stroke-dasharray="3 4" stroke-width="1.2" d="M2 45Q43 55 39 33C35 19 15 49 58 36"/><path fill="#dcf2eb" d="M45 20L92 6 77 43 64 31 57 39 56 26Z"/><path d="M56 26L92 6 64 31M57 39L59 28"/></svg>
 <div id="switcher"><button id="short">定型文</button><button id="long">業務資料</button></div><div class="tagActions"><button id="add"><i data-i="plus"></i>新規登録</button><button id="manageTags">タグ編集</button></div><label class="search"><i data-i="search"></i><input id="query" type="search" placeholder="定型文を検索" aria-label="定型文を検索"></label><nav></nav><div id="list"></div></aside></main>
-<dialog><h2>使い方</h2>文字を選択して上部のツールバーで太字や見出しを設定できます。「新規登録」で本文から取り込むと書式も保存されます。<p>本文に登録した読みを入力し、日本語の変換を確定します。候補をクリックするか、↑ ↓ で選んで Enter または Tab で挿入できます。Esc で候補を閉じます。<p>定型文の ＋ を押すとカーソル位置に挿入します。範囲を選択している場合は置き換えます。</p>「アプリに保存」で左の文書一覧に追加できます。保存後の変更は自動保存されます。「新しい文書」で次の文書を作成できます。「出力」からWord・リッチテキスト・印刷を選べます。「PDFに保存」「ワードに保存」「テキストに保存」で直接ダウンロードできます。テキスト（.txt）は書式なしのUTF-8です。コピーと文書保存の対象は本文です。タイトルと本文はこのブラウザに自動保存されます。<form method="dialog"><button class="primary">閉じる</button></form><p>「タグ編集」で分類を追加・改名・削除できます。「新規登録」やペンの編集画面でタグを選べます。各項目のペンを押すと編集できます。登録内容はこのブラウザに保存されます。</p><p>「業務資料」からひな形を選んで内容を確認し、本文に挿入できます。登録した読みの入力でも呼び出せます。</p></dialog><dialog id="tagManager" aria-labelledby="tagHeading">
+<dialog><h2>使い方</h2><p>「＋ 表」で表を作り、セルをクリックして編集できます。「AI文を貼り付け」ではMarkdownの表や見出しを取り込めます。表を含む文書は「Excel・出力」からExcelまたはWordを選んで保存してください。</p>文字を選択して上部のツールバーで太字や見出しを設定できます。「新規登録」で本文から取り込むと書式も保存されます。<p>本文に登録した読みを入力し、日本語の変換を確定します。候補をクリックするか、↑ ↓ で選んで Enter または Tab で挿入できます。Esc で候補を閉じます。<p>定型文の ＋ を押すとカーソル位置に挿入します。範囲を選択している場合は置き換えます。</p>「アプリに保存」で左の文書一覧に追加できます。保存後の変更は自動保存されます。「新しい文書」で次の文書を作成できます。「出力」からWord・リッチテキスト・印刷を選べます。「PDFに保存」「ワードに保存」「テキストに保存」で直接ダウンロードできます。テキスト（.txt）は書式なしのUTF-8です。コピーと文書保存の対象は本文です。タイトルと本文はこのブラウザに自動保存されます。<form method="dialog"><button class="primary">閉じる</button></form><p>「タグ編集」で分類を追加・改名・削除できます。「新規登録」やペンの編集画面でタグを選べます。各項目のペンを押すと編集できます。登録内容はこのブラウザに保存されます。</p><p>「業務資料」からひな形を選んで内容を確認し、本文に挿入できます。登録した読みの入力でも呼び出せます。</p></dialog><dialog id="tagManager" aria-labelledby="tagHeading">
 <div class="actions"><h2 id="tagHeading"></h2><button class="push" id="tagClose" aria-label="閉じる">✕</button></div>
 <form id="tagForm"><input maxlength="24" required aria-label="新しいタグ名" placeholder="新しいタグ名"><button class="primary">追加</button></form>
 <div id="tagError" role="alert"></div><div id="tagRows"></div>
@@ -132,7 +132,7 @@ const defaults=[...legacyCategories.map((cat,i)=>({cat,id:'s'+i,doc:false})),...
 function clean(html){
  const temp=document.createElement('template'),out=document.createElement('div')
  temp.innerHTML=html
- const tags=new Set('DIV P BR B STRONG EM I U S STRIKE SPAN FONT H1 H2 H3 UL OL LI'.split(' '))
+ const tags=new Set('DIV P BR B STRONG EM I U S STRIKE SPAN FONT H1 H2 H3 UL OL LI TABLE THEAD TBODY TFOOT TR TH TD'.split(' '))
  function walk(node,parent,depth){
   if(depth>80)return
   if(node.nodeType===3){parent.append(node.data);return}
@@ -216,9 +216,12 @@ function setup(el){
   button(cmd,label,'<svg viewBox="0 0 24 24"><path d="M3 5h18M'+x+' 10h12M3 15h18M'+x+' 20h12"/></svg>')
  }
  button('insertUnorderedList','箇条書き','• ☰');button('insertOrderedList','番号付きリスト','1. ☰');button('removeFormat','文字書式をクリア','Tₓ')
+ for(const [label,action] of [['＋ 表',()=>openTable(el)],['AI文を貼り付け',()=>openAI(el)]]){
+  const b=document.createElement('button');b.type='button';b.textContent=label;b.className='extra';b.onclick=action;bar.append(b)
+ }
  function refresh(){
   if(!el.contains(getSelection().anchorNode))return
-  bar.querySelectorAll('button').forEach(b=>b.ariaPressed=String(document.queryCommandState(b.dataset.cmd)))
+  bar.querySelectorAll('button[data-cmd]').forEach(b=>b.ariaPressed=String(document.queryCommandState(b.dataset.cmd)))
   const tag=document.queryCommandValue('formatBlock').toLowerCase()
   block.value=/^h[123]$/.test(tag)?tag:'div'
   size.value=document.queryCommandValue('fontSize')||'3'
@@ -328,8 +331,8 @@ $('#dismiss').onclick=()=>editor.close()
 $('#editForm').onsubmit=e=>{
 e.preventDefault()
 const name=labelField.value.trim(),keys=reading.value.split(/[,、，]/).map(x=>x.trim()).filter(Boolean),t=content.value
-if(!name||!keys.length||!t.trim()){$('#error').textContent='名前・読み・文章をすべて入力してください。';return}
-persist({id:p?.id||'user'+Date.now(),doc:long,custom:true,name,keys:[name,...keys],t,html:clean(content.innerHTML),cat:tagChoice.value})
+if(!name||!keys.length||(!t.trim()&&!content.querySelector('table'))){$('#error').textContent='名前・読み・文章をすべて入力してください。';return}
+persist({id:p?.id||'user'+Date.now(),doc:long,custom:true,name,keys:[name,...keys],t:t.trim()?t:'表',html:clean(content.innerHTML),cat:tagChoice.value})
 }
 editor.showModal()
 }
@@ -373,7 +376,7 @@ $('#list').scrollTop=0
 q.oninput=list;list()
 const docKey='tsumugi-v1',drawer=$('#documents'),findDoc=$('#findDoc')
 let activeId=null,modified=0,others=[]
-const hasContent=()=>Boolean(title.value.trim()||a.value.trim())
+const hasContent=()=>Boolean(title.value.trim()||a.value.trim()||a.querySelector("table"))
 function applyDraft(d){
  activeId=d.activeId||null;modified=d.modified||0;others=d.others||[]
  loadText(a,d.body,d.html);title.value=d.title;toggle.ariaPressed=d.enabled
@@ -499,7 +502,7 @@ function insert(t,n=0,html){
  before=[...state(),n>0]
  const r=cursor(a),start=prefix(r).length-n
  if(n)r.setStart(...textPoint(start,true))
- const empty=!a.value||(!r.collapsed&&r.toString()===a.textContent)
+ const empty=(!a.value&&!a.querySelector("table"))||(!r.collapsed&&r.toString()===a.textContent)
  selectRange(a,r)
  inserting=true
  try{
@@ -748,9 +751,103 @@ article{container-type:inline-size}
  #printSheet li{break-inside:avoid}
 }
 </style>
+
+<style>
+.tools button.extra{background:#e1f3ed;color:#076957;font-size:13px;font-weight:bold;padding:4px 10px}
+.rich table,#preview table,#sample table{border-collapse:collapse;width:100%;margin:12px 0;table-layout:fixed;white-space:pre-wrap;overflow-wrap:anywhere}
+:is(.rich,#preview,#sample) :is(td,th){border:1px solid #aac5be;padding:6px 10px;vertical-align:top;min-width:60px}
+:is(.rich,#preview,#sample) th{background:#e2f2ee;color:#155e54;text-align:left}
+.rich tr{break-inside:avoid}
+#source{width:100%;height:22vh;border:1px solid #adc9c2;padding:12px;border-radius:8px;font:14px/1.6 monospace}
+#sample{max-height:26vh;overflow:auto;white-space:pre-wrap;background:#f6f9f8;padding:10px;margin:10px 0}
+#aiBox{width:min(660px,94vw)}
+#tableBox input[type=number]{width:72px;border:1px solid #adc9c2;padding:6px;border-radius:6px}
+#aiError{color:#b33128}
+</style>
+<dialog id="tableBox"><form id="tableForm"><h2>表を挿入</h2>
+<p><label>行数 <input id="nr" type="number" min="1" max="200" value="4" required></label>　<label>列数 <input id="nc" type="number" min="1" max="30" value="3" required></label></p>
+<p><label><input id="headRow" type="checkbox" checked> 先頭行を見出しにする</label></p>
+<div class="actions"><button type="button" onclick="this.closest('dialog').close()">キャンセル</button><button class="primary push">表を挿入</button></div></form></dialog>
+<dialog id="aiBox"><h2>AI文を貼り付け</h2>
+<p>Markdown または普通の文章を貼り付けてください。<button id="example">入力例を表示</button>　<a href="README.md" target="_blank">AI用の説明書</a></p>
+<textarea id="source" aria-label="Markdown入力" placeholder="ここに貼り付け…"></textarea>
+<small>プレビュー</small><div id="sample"></div><p id="aiError" role="alert"></p>
+<div class="actions"><button onclick="this.closest('dialog').close()">キャンセル</button><button class="primary push" id="importAI">挿入</button></div></dialog>
+<script>
+function putBlocks(el,html){
+ if(el===a)return insert('',0,html)
+ selectRange(el,cursor(el))
+ if(!el.textContent&&!el.querySelector('table'))loadText(el,'',html)
+ else document.execCommand('insertHTML',false,clean(html))
+ remember(el)
+}
+function openTable(el){
+ const box=$('#tableBox')
+ box.showModal()
+ $('#tableForm').onsubmit=e=>{
+  e.preventDefault()
+  const rows=+$('#nr').value,cols=+$('#nc').value
+  let html='<table><tbody>'
+  for(let i=0;i<rows;i++){
+   const header=i===0&&$('#headRow').checked
+   html+='<tr>'+Array.from({length:cols},(_,j)=>header?'<th>項目'+(j+1)+'</th>':'<td><br></td>').join('')+'</tr>'
+  }
+  box.close();putBlocks(el,html+'</tbody></table><div><br></div>')
+ }
+}
+function markdown(raw){
+ const lines=raw.trim().replace(/^```(?:markdown|md)?\s*\n([\s\S]*)\n```$/i,'$1').replace(/\r/g,'').split('\n')
+ const out=document.createElement('div')
+ function add(parent,tag,str){
+  const el=document.createElement(tag);parent.append(el)
+  if(!str)el.append(document.createElement('br'))
+  else str.split(/\*\*(.+?)\*\*/g).forEach((v,i)=>{
+   if(i%2){const b=document.createElement('strong');b.textContent=v;el.append(b)}else el.append(v)
+  })
+ }
+ const cells=line=>line.trim().slice(1,-1).split('|').map(x=>x.trim())
+ const pipe=line=>/^\s*\|.*\|\s*$/.test(line||'')
+ for(let i=0;i<lines.length;i++){
+  const line=lines[i],h=line.match(/^(#{1,3})\s+(.+)/)
+  if(pipe(line)&&pipe(lines[i+1])&&cells(lines[i+1]).every(x=>/^:?-{3,}:?$/.test(x))){
+   const table=document.createElement('table'),n=cells(line).length
+   out.append(table)
+   if(cells(lines[i+1]).length!==n)throw Error((i+2)+'行目の区切りの数を確認してください。')
+   function row(values,tag){
+    if(values.length!==n)throw Error((i+1)+'行目の列数を'+n+'列に揃えてください。')
+    const tr=table.insertRow();values.forEach(v=>add(tr,tag,v))
+   }
+   row(cells(line),'th');i++
+   while(pipe(lines[i+1]))row(cells(lines[++i]),'td')
+  }else if(h)add(out,'h'+h[1].length,h[2])
+  else if(/^[-*] /.test(line)){
+   if(out.lastChild?.tagName!=='UL')out.append(document.createElement('ul'))
+   add(out.lastChild,'li',line.slice(2))
+  }else add(out,'div',line)
+ }
+ if(out.lastChild?.tagName==='TABLE')add(out,'div','')
+ return out.innerHTML
+}
+function openAI(el){
+ const box=$('#aiBox'),src=$('#source'),btn=$('#importAI'),sample=$('#sample')
+ btn.textContent=cursor(el).collapsed?'カーソル位置に挿入':'選択範囲を置換'
+ src.oninput=()=>{
+  sample.replaceChildren();$('#aiError').textContent='';btn.disabled=true
+  try{if(src.value.trim()){sample.innerHTML=markdown(src.value);btn.disabled=false}}
+  catch(e){$('#aiError').textContent=e.message}
+ }
+ $('#example').onclick=()=>{
+  if(src.value&&!confirm('入力欄を例文に置き換えますか？'))return
+  src.value='# 会議メモ\n**日時**　［記入］\n## 対応事項\n| 内容 | 担当 | 期限 |\n| --- | --- | --- |\n| 資料作成 | 佐藤 | 4月10日 |\n| 確認 | ［記入］ | 4月12日 |';src.oninput()
+ }
+ btn.onclick=()=>{box.close();putBlocks(el,sample.innerHTML);src.value=''}
+ src.oninput();box.showModal();src.focus()
+}
+</script>
 <dialog id="formats" aria-labelledby="formatTitle">
 <div class="actions"><h2 id="formatTitle" style="margin:0">文書を保存</h2><button id="exitFormats" style="margin-left:auto" aria-label="閉じる">✕</button></div>
 <p>タイトルをファイル名に使い、本文だけを出力します。</p>
+<button class="choice" id="excel"><strong>XLSX</strong><span>Excel ブック<small>表をセルに分けて保存します。</small></span></button>
 <button class="choice" id="word"><strong>DOCX</strong><span>Word 文書<small>Wordで開いて編集できます。</small></span></button>
 <button class="choice" id="rtf"><strong>RTF</strong><span>リッチテキスト<small>文字の書式や段落の配置を維持します。</small></span></button>
 <button class="choice" id="pdf"><strong>PDF</strong><span>印刷・プレビュー<small>印刷画面を開きます。PDFの直接保存は本文上部の「PDFに保存」をお使いください。</small></span></button>
@@ -770,7 +867,7 @@ window.addEventListener('afterprint',()=>{document.title=originalTitle;sheet.rep
 $('#pdf').onclick=()=>{formats.close();preparePrint();requestAnimationFrame(()=>window.print())}
 
 // Convert browser formatting into paragraphs with styled text runs.
-function paragraphs(){
+function paragraphs(root=a,office=false){
  const result=[]
  let para
  function begin(block){
@@ -793,6 +890,21 @@ function paragraphs(){
  function walk(node,block){
   if(node.nodeType===3){add(node.data,node.parentElement,block);return}
   const tag=node.tagName
+  if(tag==='TABLE'){
+   para=null
+   const table=Array.from(node.rows,row=>Array.from(row.cells,cell=>({
+    header:cell.tagName==='TH',parts:paragraphs(cell)
+   })))
+   if(office&&table.some(row=>row.length))result.push({table})
+   else for(const row of table){
+    begin(block)
+    row.forEach((cell,i)=>{
+     if(i)add('\t',node,block)
+     cell.parts.forEach((part,j)=>{if(j)add(' ',node,block);para.runs.push(...part.runs)})
+    })
+   }
+   para=null;return
+  }
   if(tag==='BR'){if(!para)begin(block);if(node.nextSibling)begin(block);return}
   const isBlock=/^(DIV|P|H[123]|LI|OL|UL)$/.test(tag)
   if(isBlock){para=null;block=node}
@@ -804,7 +916,7 @@ function paragraphs(){
   for(const child of node.childNodes)walk(child,block)
   if(isBlock)para=null
  }
- walk(a,a)
+ walk(root,root)
  return result
 }
 const xml=text=>text.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('\t','</w:t><w:tab/><w:t xml:space="preserve">')
@@ -833,7 +945,17 @@ function word(rows){
    '<w:color w:val="'+r.color+'"/><w:sz w:val="'+r.size+'"/>'+(r.underline?'<w:u w:val="single"/>':'')+
    '<w:lang w:eastAsia="ja-JP"/></w:rPr><w:t xml:space="preserve">'+xml(r.text)+'</w:t></w:r>'
  }
- const body=rows.map(p=>'<w:p><w:pPr>'+(p.level?'<w:keepNext/>':'')+'<w:spacing w:after="80" w:line="340" w:lineRule="auto"/><w:jc w:val="'+p.align+'"/>'+(p.level?'<w:outlineLvl w:val="'+(p.level-1)+'"/>':'')+'</w:pPr>'+p.runs.map(run).join('')+'</w:p>').join('')
+ const paragraph=p=>'<w:p><w:pPr>'+(p.level?'<w:keepNext/>':'')+'<w:spacing w:after="80" w:line="340" w:lineRule="auto"/><w:jc w:val="'+p.align+'"/>'+(p.level?'<w:outlineLvl w:val="'+(p.level-1)+'"/>':'')+'</w:pPr>'+p.runs.map(run).join('')+'</w:p>'
+ function grid(table){
+  const n=Math.max(...table.map(r=>r.length)),w=Math.floor(9600/n)
+  const borders=['top','left','bottom','right','insideH','insideV'].map(k=>'<w:'+k+' w:val="single" w:sz="6" w:color="AAC5BE"/>').join('')
+  return '<w:tbl><w:tblPr><w:tblW w:w="9600" w:type="dxa"/><w:tblBorders>'+borders+'</w:tblBorders></w:tblPr><w:tblGrid>'+('<w:gridCol w:w="'+w+'"/>').repeat(n)+'</w:tblGrid>'+
+   table.map(row=>'<w:tr>'+Array.from({length:n},(_,i)=>{
+    const c=row[i]
+    return '<w:tc><w:tcPr><w:tcW w:w="'+w+'" w:type="dxa"/>'+(c?.header?'<w:shd w:fill="E2F2EE"/>':'')+'</w:tcPr>'+(c?.parts.map(paragraph).join('')||'<w:p/>')+'</w:tc>'
+   }).join('')+'</w:tr>').join('')+'</w:tbl><w:p/>'
+ }
+ const body=rows.map(p=>p.table?grid(p.table):paragraph(p)).join('')
  return zip({
  '[Content_Types].xml':'<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>',
  '_rels/.rels':'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>',
@@ -963,10 +1085,52 @@ function makePDF(rows){
 for(const [id,ext] of [['#directPdf','pdf'],['#directWord','docx'],['#directTxt','txt']]){
  $(id).onclick=()=>{closeMenu();save(ext)}
 }
+
+function excel(rows){
+ const ns='http://schemas.openxmlformats.org/spreadsheetml/2006/main'
+ const rel='http://schemas.openxmlformats.org/officeDocument/2006/relationships'
+ const types='application/vnd.openxmlformats-officedocument.spreadsheetml.'
+ const links=items=>'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'+items.map(([kind,path],i)=>'<Relationship Id="rId'+(i+1)+'" Type="'+rel+'/'+kind+'" Target="'+path+'"/>').join('')+'</Relationships>'
+ const col=n=>n>0?col(Math.floor((n-1)/26))+String.fromCharCode(65+(n-1)%26):''
+ const plain=p=>p.runs.map(r=>r.text).join('')
+ const data=[],merges=[]
+ let width=1
+ for(const p of rows)if(p.table)for(const row of p.table)width=Math.max(width,row.length)
+ const size=Math.max(16,Math.floor(96/width))
+ function write(values,merge){
+  const i=data.length+1
+  if(merge&&width>1)merges.push('<mergeCell ref="A'+i+':'+col(width)+i+'"/>')
+  let height=24
+  const cells=values.map(([v,style],j)=>{
+   if(v.length>32767)throw Error('Excelの1セルの上限は32,767文字です。長い段落を分割してください。')
+   const lines=v.split('\n').reduce((k,t)=>k+Math.max(1,Math.ceil(t.replace(/[^\x00-\x7f]/g,'aa').length/((merge?size*width:size)-2))),0)
+   height=Math.max(height,Math.min(409,lines*20+8))
+   const numeric=style===2&&/^-?(?:0|[1-9]\d*)(?:\.\d+)?$/.test(v)&&v.length<=15
+   const text=v.replace(/_x[\da-f]{4}_/gi,x=>'_x005F_'+x.slice(1)).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+   return '<c r="'+col(j+1)+i+'" s="'+style+'" '+(numeric?'t="n"><v>'+v+'</v>':'t="inlineStr"><is><t xml:space="preserve">'+text+'</t></is>')+'</c>'
+  }).join('')
+  data.push('<row r="'+i+'" ht="'+height+'" customHeight="1">'+cells+'</row>')
+ }
+ for(const p of rows){
+  if(p.table)for(const row of p.table)write(row.map(c=>[c.parts.map(plain).join('\n'),c.header?3:2]),false)
+  else write([[plain(p),p.level?1:0]],true)
+ }
+ if(width>16384||data.length>1048576)throw Error('Excelの行数または列数の上限を超えています。')
+ const files={
+ '[Content_Types].xml':'<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>'+[['workbook','sheet.main'],['worksheets/sheet1','worksheet'],['styles','styles']].map(([path,t])=>'<Override PartName="/xl/'+path+'.xml" ContentType="'+types+t+'+xml"/>').join('')+'</Types>',
+ '_rels/.rels':links([['officeDocument','xl/workbook.xml']]),
+ 'xl/_rels/workbook.xml.rels':links([['worksheet','worksheets/sheet1.xml'],['styles','styles.xml']]),
+ 'xl/workbook.xml':'<workbook xmlns="'+ns+'" xmlns:r="'+rel+'"><sheets><sheet name="本文" sheetId="1" r:id="rId1"/></sheets></workbook>',
+ 'xl/worksheets/sheet1.xml':'<worksheet xmlns="'+ns+'"><cols><col min="1" max="'+width+'" width="'+size+'" customWidth="1"/></cols><sheetData>'+data.join('')+'</sheetData>'+(merges.length?'<mergeCells count="'+merges.length+'">'+merges.join('')+'</mergeCells>':'')+'</worksheet>',
+ 'xl/styles.xml':'<styleSheet xmlns="'+ns+'"><fonts count="2"><font><sz val="11"/><name val="Yu Gothic"/></font><font><b/><sz val="12"/><color rgb="FF155E54"/><name val="Yu Gothic"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FFE2F2EE"/></patternFill></fill></fills><borders count="2"><border/><border>'+['left','right','top','bottom'].map(side=>'<'+side+' style="thin"><color rgb="FFAAC5BE"/></'+side+'>').join('')+'</border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="4">'+[0,1,2,3].map(i=>'<xf numFmtId="0" fontId="'+i%2+'" fillId="'+(i===3?2:0)+'" borderId="'+Number(i>=2)+'" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment vertical="center" wrapText="1"/></xf>').join('')+'</cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>'
+ }
+ return new Blob([zip(files)],{type:types+'sheet'})
+}
+$('#excel').onclick=()=>save('xlsx')
 function save(ext){
  try{
-  const rows=paragraphs()
-  const file=ext==='txt'
+  const rows=paragraphs(a,ext==='docx'||ext==='xlsx')
+  const file=ext==='xlsx'?excel(rows):ext==='txt'
    ?new Blob(['\uFEFF',rows.map(p=>p.runs.map(r=>r.text).join('')).join('\r\n')],{type:'text/plain;charset=utf-8'})
    :ext==='pdf'?makePDF(rows):ext==='docx'?word(rows):richText(rows)
   const link=document.createElement('a')
@@ -974,10 +1138,11 @@ function save(ext){
   document.body.append(link);link.click();link.remove()
   setTimeout(()=>URL.revokeObjectURL(link.href),60000)
   formats.close()
- }catch(err){console.error(err);$('#saveError').textContent='文書を保存できませんでした。印刷・プレビューもお試しください。';if(!formats.open)formats.showModal()}
+ }catch(err){console.error(err);$('#saveError').textContent=err.message.startsWith('Excel')?err.message:'文書を保存できませんでした。印刷・プレビューもお試しください。';if(!formats.open)formats.showModal()}
 }
 $('#word').onclick=()=>save('docx')
 $('#rtf').onclick=()=>save('rtf')
 })()
 </script>
 </html>
+
